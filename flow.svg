@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="854" viewBox="0 0 1260 854" role="img" aria-labelledby="title desc">
+  <title id="title">Утренняя сводка по магазину</title>
+  <desc id="desc">Python проверяет таблицу и рассчитывает сигналы. Проверенные рекомендации из примера или от модели дополняют факты. При ошибке остаются правила. Сводка сохраняется на компьютере. В Telegram её можно отправить через подтверждение в demo.py или с флагом --send в brief.py.</desc>
+  <defs>
+    <style>
+      text {font-family:Arial,'DejaVu Sans',sans-serif;fill:#142e45}
+      .heading {font-size:38px;font-weight:bold}
+      .label {font-size:17px;font-weight:bold;letter-spacing:1.3px;fill:#116960}
+      .title {font-size:25px;font-weight:bold}
+      .note {font-size:20px;fill:#385568}
+      .mono {font-family:Consolas,'DejaVu Sans Mono',monospace;font-size:20px;font-weight:bold}
+      .light {fill:#fff}
+      .mint {fill:#8de6cf}
+      .edge {fill:none;stroke:#478880;stroke-width:3;stroke-linejoin:round}
+      .card {fill:#fff;stroke:#d5e3e7;stroke-width:1.5}
+    </style>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#478880"/>
+    </marker>
+  </defs>
+  <rect width="1260" height="854" rx="24" fill="#f1f6f7"/>
+  <text x="38" y="59" class="heading">Утренняя сводка по магазину</text>
+  <text x="1220" y="55" class="label" text-anchor="end">ПОСЛЕДНИЙ ЗАКРЫТЫЙ ДЕНЬ</text>
+  <rect class="card" x="38" y="91" width="366" height="124" rx="16"/>
+  <text x="61" y="128" class="mono">sales.csv</text>
+  <text x="61" y="163" class="note">12 товаров за 3 дня</text>
+  <text x="61" y="190" class="note">Продажи, реклама, остатки</text>
+  <path class="edge" marker-end="url(#tip)" d="M404 153H442"/>
+  <rect x="448" y="91" width="774" height="124" rx="16" fill="#16364e"/>
+  <text x="474" y="129" class="title light">Python проверяет данные и считает показатели</text>
+  <text x="474" y="163" class="note light">Пропуск или дубль строки останавливает обработку.</text>
+  <text x="474" y="190" class="note mint">В сводку попадут до четырёх товаров по приоритету.</text>
+  <path class="edge" d="M834 215V241M219 241H1041"/>
+  <path class="edge" marker-end="url(#tip)" d="M219 240V264"/>
+  <path class="edge" marker-end="url(#tip)" d="M630 240V264"/>
+  <path class="edge" marker-end="url(#tip)" d="M1041 240V264"/>
+  <rect class="card" x="38" y="269" width="372" height="178" rx="16"/>
+  <rect x="444" y="269" width="372" height="178" rx="16" fill="#d9f2eb"/>
+  <rect class="card" x="850" y="269" width="372" height="178" rx="16"/>
+  <text x="61" y="305" class="label">ДЕМО</text>
+  <text x="61" y="341" class="mono">example.json</text>
+  <text x="61" y="376" class="note">Сверяем данные с образцом.</text>
+  <text x="61" y="406" class="note">Без обращения к модели.</text>
+  <text x="467" y="305" class="label">ЖИВОЙ ЗАПРОС</text>
+  <text x="467" y="341" class="mono">--ai</text>
+  <text x="467" y="376" class="note">ИИ изучает динамику, задаёт</text>
+  <text x="467" y="406" class="note">вопрос и предлагает проверку.</text>
+  <text x="873" y="305" class="label">ПРАВИЛА</text>
+  <text x="873" y="341" class="title">Базовые действия</text>
+  <text x="873" y="376" class="note">Без модели, при сбое или</text>
+  <text x="873" y="406" class="note">при отклонении ответа.</text>
+  <path class="edge" marker-end="url(#tip)" d="M219 447V479"/>
+  <path class="edge" marker-end="url(#tip)" d="M630 447V479"/>
+  <path class="edge" marker-end="url(#tip)" d="M1041 447V479"/>
+  <rect x="38" y="484" width="1184" height="120" rx="16" fill="#16364e"/>
+  <text x="62" y="522" class="title light">Проверка и сборка сводки</text>
+  <text x="62" y="556" class="note light">Проверяем позиции, сигнал и текст. Численные факты и порядок товаров берём из расчёта.</text>
+  <text x="62" y="583" class="note mint">В сообщении указываем фактический источник рекомендаций.</text>
+  <path class="edge" marker-end="url(#tip)" d="M219 604V642"/>
+  <path class="edge" marker-end="url(#tip)" d="M630 604V642"/>
+  <path class="edge" marker-end="url(#tip)" d="M1041 604V642"/>
+  <rect class="card" x="38" y="647" width="372" height="171" rx="16"/>
+  <rect class="card" x="444" y="647" width="372" height="171" rx="16"/>
+  <rect class="card" x="850" y="647" width="372" height="171" rx="16"/>
+  <text x="61" y="682" class="label">ЛОКАЛЬНО</text>
+  <text x="61" y="716" class="mono">out/</text>
+  <text x="61" y="750" class="note">brief.txt и all.json</text>
+  <text x="61" y="780" class="note">Текст запроса в request.txt</text>
+  <text x="467" y="682" class="label">TELEGRAM · ВАРИАНТ 1</text>
+  <text x="467" y="716" class="mono">demo.py</text>
+  <text x="467" y="750" class="note">Выбрать 2, подключить бота.</text>
+  <text x="467" y="780" class="note">После просмотра ввести 1.</text>
+  <text x="873" y="682" class="label">TELEGRAM · ВАРИАНТ 2</text>
+  <text x="873" y="716" class="mono">brief.py --send</text>
+  <text x="873" y="750" class="note">Отправка в заданный чат</text>
+  <text x="873" y="780" class="note">без повторного подтверждения.</text>
+</svg>
